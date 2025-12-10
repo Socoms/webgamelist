@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게임 포트폴리오 - 김태원</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 게임 포트폴리오</h1>
+            <p class="subtitle">김태원의 게임 개발 작품 모음</p>
+        </header>
+
+        <div class="controls">
+            <div class="search-box">
+                <input type="text" placeholder="게임 검색..." id="searchInput">
+                <span class="search-icon">🔍</span>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">전체</button>
+                <button class="filter-btn" data-filter="action">액션</button>
+                <button class="filter-btn" data-filter="puzzle">퍼즐</button>
+                <button class="filter-btn" data-filter="shooting">슈팅</button>
+                <button class="filter-btn" data-filter="platformer">플랫포머</button>
+                <button class="filter-btn" data-filter="educational">교육</button>
+                <button class="filter-btn" data-filter="word">단어</button>
+            </div>
+
+            <select class="sort-select" id="sortSelect">
+                <option value="default">기본 순서</option>
+                <option value="title-asc">제목 (가나다순)</option>
+                <option value="title-desc">제목 (역순)</option>
+                <option value="genre-asc">장르순</option>
+            </select>
+        </div>
+
+        <div class="games-grid" id="gamesGrid">
+            <!-- 게임 카드들이 JavaScript로 동적으로 생성됩니다 -->
+        </div>
+
+        <div class="game-count" id="gameCount"></div>
+
+        <footer>
+            <p>© 2025 김태원 | 신라대학교 컴퓨터소프트웨어공학부</p>
+            <p style="margin-top: 10px;">모든 게임은 웹 브라우저에서 플레이 가능합니다.</p>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
